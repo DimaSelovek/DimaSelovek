@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="224" viewBox="0 0 490 224" role="img" aria-labelledby="title">
+<title id="title">GugelGPT TV — Android TV launcher</title><rect width="490" height="224" rx="32" fill="#243347"/>
+<path d="M347 0H458Q490 0 490 32V192Q490 224 458 224H347C373 196 363 178 336 156C303 128 304 98 344 73C376 54 375 26 347 0Z" fill="#31465E"/>
+<circle cx="402" cy="110" r="66" fill="#B5C7FF"/>
+<rect x="346" y="78" width="104" height="64" rx="10" fill="#192635"/><rect x="354" y="86" width="88" height="48" rx="5" fill="#D5E2FF"/>
+<path d="M354 120L375 101 391 114 408 95 442 122V129Q442 134 437 134H359Q354 134 354 129Z" fill="#6E83BB"/>
+<g fill="#FFF2DE"><rect x="361" y="121" width="15" height="9" rx="3"/><rect x="380" y="121" width="15" height="9" rx="3"/><rect x="399" y="121" width="15" height="9" rx="3"/></g>
+<rect x="387" y="144" width="22" height="4" rx="2" fill="#182634"/>
+<g font-family="Inter, Arial, Helvetica, sans-serif"><text x="28" y="42" font-size="12" font-weight="700" letter-spacing="2" fill="#D5E2FF">01 / ANDROID TV</text><text x="27" y="84" font-size="30" font-weight="750" fill="#F2F5FF">GugelGPT TV</text><text x="28" y="116" font-size="16" fill="#DAE4F6">Custom TV launcher.</text><text x="28" y="140" font-size="16" fill="#DAE4F6">Wallpapers, remote &amp; studio.</text>
+<rect x="28" y="166" width="145" height="32" rx="16" fill="#B5C7FF"/><text x="100" y="187" font-size="12" text-anchor="middle" font-weight="700" fill="#243347">VIEW PROJECT</text><path d="M181 175h12v12m0-12-12 12" fill="none" stroke="#D5E2FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

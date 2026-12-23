@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">SELOVEK — developer and interface enthusiast</title><desc id="desc">Material-inspired dark panel, pastel organic patterns and code-inspired shapes.</desc>
+<defs><clipPath id="frame"><rect width="1000" height="340" rx="40"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="340" fill="#171A20"/>
+<path d="M651 0H1000V340H651C684 303 662 277 627 246C582 206 599 173 641 151C685 128 710 105 689 69C678 50 655 31 651 0Z" fill="#242B37"/>
+<circle cx="839" cy="155" r="151" fill="#B5C7FF"/><path d="M845 6C896 6 893 67 923 93C953 121 990 106 990 158C990 206 943 209 918 236C892 264 889 306 841 306C793 306 790 266 765 242C738 216 692 211 692 160C692 106 737 115 763 87C788 59 793 6 845 6Z" fill="#C5E7CA"/>
+<path d="M841 57C853 109 878 133 933 154C881 170 852 198 841 251C825 198 802 173 749 154C802 135 827 110 841 57Z" fill="#263C2E"/>
+<circle cx="951" cy="65" r="32" fill="#F5D5E0" stroke="#171A20" stroke-width="8"/><circle cx="724" cy="285" r="25" fill="#F4D6A9" stroke="#171A20" stroke-width="8"/>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<rect x="45" y="37" width="139" height="34" rx="17" fill="#2C3446"/>
+<circle cx="63" cy="54" r="5" fill="#B5C7FF"/>
+<text x="77" y="59" font-size="12" font-weight="700" fill="#DCE5FF" letter-spacing="1.7">HELLO, WORLD</text>
+<text x="43" y="155" font-size="76" font-weight="800" fill="#EDF0F7" letter-spacing="-2">SELOVEK.</text>
+<text x="47" y="201" font-size="25" font-weight="500" fill="#B5C7FF">Code that feels like a product.</text>
+<text x="47" y="232" font-size="17" fill="#C7CBD4">Interfaces · Automation · Everyday tools</text>
+<rect x="45" y="271" width="146" height="34" rx="17" fill="#C5E7CA"/><text x="118" y="293" font-size="13" font-weight="700" text-anchor="middle" fill="#263C2E">BUILD / CREATE</text>
+<rect x="201" y="271" width="117" height="34" rx="17" fill="#292F3A"/><text x="260" y="293" font-size="13" text-anchor="middle" fill="#E3E7F0">DESIGN / UI</text>
+<rect x="328" y="271" width="112" height="34" rx="17" fill="#292F3A"/><text x="384" y="293" font-size="13" text-anchor="middle" fill="#E3E7F0">AUTOMATE</text>
+</g></g></svg>

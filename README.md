@@ -17,15 +17,8 @@
 - **[College Schedule Bot](https://github.com/DimaSelovek/college-schedule-bot)** — Telegram scheduling, replacements, notifications and photo recognition.
 - **[PeriphDeck](https://github.com/DimaSelovek/periphdeck)** — a Windows peripheral control center with Material Expressive UI and extensible device adapters. [Windows preview](https://github.com/DimaSelovek/periphdeck/releases/tag/v0.1.0).
 
-## ◈ Toolkit
-
-<p>
-  <code>Python</code> &nbsp;
-  <code>JavaScript</code> &nbsp;
-  <code>HTML / CSS</code> &nbsp;
-  <code>aiogram</code> &nbsp;
-  <code>Cloudflare Workers</code> &nbsp;
-  <code>SQLite / D1</code>
+<p align="center">
+  <img src="toolkit.svg" width="99%" alt="Toolkit: Python, JavaScript, HTML / CSS, aiogram, Cloudflare Workers, SQLite / D1">
 </p>
 
 <sub>Always building. Always learning.</sub>

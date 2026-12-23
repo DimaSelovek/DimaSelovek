@@ -9,7 +9,8 @@
 <p align="center">
   <a href="https://github.com/DimaSelovek/android-tv-launcher"><img src="gugelgpt-tv.svg" alt="GugelGPT TV — Android TV launcher" width="49%"></a>
   <a href="https://github.com/DimaSelovek/college-schedule-bot"><img src="college-schedule.svg" alt="College Schedule Bot — Telegram schedule assistant" width="49%"></a>
-  <a href="https://github.com/DimaSelovek/periphdeck"><img src="periphdeck.svg" alt="PeriphDeck — Windows peripheral control center" width="49%"></a>
+  <br>
+  <a href="https://github.com/DimaSelovek/periphdeck"><img src="periphdeck.svg" alt="PeriphDeck — Windows peripheral control center" width="99%"></a>
 </p>
 
 - **[GugelGPT TV](https://github.com/DimaSelovek/android-tv-launcher)** — a customizable Android TV launcher with a remote studio, wallpapers, clocks, and an adaptive home screen.

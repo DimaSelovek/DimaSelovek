@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://github.com/DimaSelovek/android-tv-launcher"><img src="https://raw.githubusercontent.com/DimaSelovek/DimaSelovek/e1b798e9d18a245605b5dde234d86f394618b622/gugelgpt-tv.svg" alt="GugelGPT TV — Android TV launcher" width="49%"></a>
   <a href="https://github.com/DimaSelovek/college-schedule-bot"><img src="https://raw.githubusercontent.com/DimaSelovek/DimaSelovek/e1b798e9d18a245605b5dde234d86f394618b622/college-schedule.svg" alt="College Schedule Bot — Telegram schedule assistant" width="49%"></a>
-  <a href="https://github.com/DimaSelovek/periphdeck"><img src="(https://raw.githubusercontent.com/DimaSelovek/DimaSelovek/1afe7f60f71f2ad622c515a4c3926ed6e310b24f/periphdeck.svg)" alt="PeriphDeck — Windows peripheral control center" width="99%"></a>
-  <a href="https://github.com/DimaSelovek/RustShell"><img src="(https://raw.githubusercontent.com/DimaSelovek/DimaSelovek/1afe7f60f71f2ad622c515a4c3926ed6e310b24f/rustshell.svg)" alt="RustShell — a portable Windows 11 shell with new look" width="99%"></a>
+  <a href="https://github.com/DimaSelovek/periphdeck"><img src="https://raw.githubusercontent.com/DimaSelovek/DimaSelovek/1afe7f60f71f2ad622c515a4c3926ed6e310b24f/periphdeck.svg" alt="PeriphDeck — Windows peripheral control center" width="99%"></a>
+  <a href="https://github.com/DimaSelovek/RustShell"><img src="https://raw.githubusercontent.com/DimaSelovek/DimaSelovek/1afe7f60f71f2ad622c515a4c3926ed6e310b24f/rustshell.svg" alt="RustShell — a portable Windows 11 shell with new look" width="99%"></a>
 </p>
 
 - **[GugelGPT TV](https://github.com/DimaSelovek/android-tv-launcher)** — a customizable Android TV launcher with a remote studio, wallpapers, clocks, and an adaptive home screen.
